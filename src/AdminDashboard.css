@@ -1,0 +1,68 @@
+.admin-page {
+  min-height: 100vh;
+  padding: 40px;
+  background: linear-gradient(-45deg, #ffb6c1, #ff69b4, #ff1493, #ffc0cb);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  color: white;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 30px;
+}
+
+.form-ajout {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.form-ajout input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+.form-ajout button {
+  background: linear-gradient(45deg, #ff69b4, #ff1493, #ffc0cb);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.tableau-produits {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.card:hover {
+  transform: rotateY(10deg) rotateX(5deg) scale(1.05);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+}
+
+.image-produit {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 15px;
+}

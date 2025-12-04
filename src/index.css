@@ -1,0 +1,117 @@
+/* ===== BODY & THEME ===== */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+
+  /* Effet pastel + texture */
+  background: repeating-linear-gradient(
+    45deg,
+    #ffd6e0,
+    #ffd6e0 10px,
+    #ffe6f0 10px,
+    #ffe6f0 20px
+  );
+}
+
+/* ===== NAVBAR FIXE ===== */
+nav {
+  background: #ff4f9a;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  font-weight: 600;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+nav a:hover {
+  text-shadow: 0 0 10px rgba(255,255,255,0.6);
+}
+
+/* ===== PRODUITS GRID ===== */
+.produits {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  padding: 60px 40px;
+}
+
+/* ===== CARD 3D ===== */
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 25px;
+  text-align: center;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  perspective: 1000px;
+}
+
+.card:hover {
+  transform: rotateY(12deg) rotateX(8deg) scale(1.05);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+}
+
+.image-produit {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover .image-produit {
+  transform: translateZ(20px) rotateY(10deg);
+}
+
+/* ===== BUTTONS ===== */
+button {
+  background: #ff4f9a;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  margin: 10px 5px 0 5px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #e63f87;
+  transform: scale(1.05);
+}
+
+/* ===== PANIER ANIMATION ===== */
+.pulse3d {
+  animation: pulse3d 0.4s ease-in-out;
+}
+
+@keyframes pulse3d {
+  0% { transform: scale(1) rotateY(0deg); }
+  50% { transform: scale(1.3) rotateY(20deg); }
+  100% { transform: scale(1) rotateY(0deg); }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .produits {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    padding: 40px 20px;
+  }
+
+  .image-produit {
+    width: 180px;
+    height: 180px;
+  }
+}

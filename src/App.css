@@ -1,0 +1,170 @@
+/* BODY ET CONTAINER */
+.app-container {
+  font-family: 'Arial', sans-serif;
+  background-color: #fff0f5;
+  padding-top: 60px;
+  min-height: 100vh;
+}
+
+/* NAVBAR */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #f8c8dc;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+  z-index: 100;
+}
+
+.navbar h1 {
+  color: #000;
+  font-size: 24px;
+}
+
+.panier-indicateur {
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* ANIMATION PULSE COMPTEUR */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.4); }
+  100% { transform: scale(1); }
+}
+
+.panier-indicateur.pulse {
+  animation: pulse 0.3s ease;
+}
+
+/* POPUP */
+.popup {
+  position: fixed;
+  top: 70px;
+  right: 20px;
+  background: #ff69b4;
+  color: rgb(255, 255, 255);
+  padding: 10px 15px;
+  border-radius: 5px;
+  z-index: 300;
+}
+
+/* PRODUITS */
+.produits {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
+  gap: 20px;
+}
+
+.card {
+  background: #b380b3;
+  border-radius: 10px;
+  width: 250px;
+  padding: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.info h3 {
+  margin: 10px 0 5px;
+  font-size: 18px;
+}
+
+.prix {
+  color: #ed3a93;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 10px;
+  width: 100%;
+  border: none;
+  background-color: #307385;
+  color: #000;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #ff69b4;
+  color: #fff;
+}
+
+/* PANIER SLIDE */
+.panier-slide {
+  position: fixed;
+  top: 60px;
+  right: -400px;
+  width: 350px;
+  height: 90vh;
+  background-color: #060504;
+  border-left: 2px solid #ff69b4;
+  padding: 20px;
+  box-shadow: -5px 5px 15px rgba(0,0,0,0.2);
+  transition: right 0.3s ease;
+  overflow-y: auto;
+  z-index: 200;
+}
+
+.panier-slide.visible {
+  right: 0;
+}
+
+.panier-slide h2 {
+  margin-top: 0;
+  color: #ff69b4;
+}
+
+.panier-slide ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.panier-slide li {
+  padding: 10px 0;
+  border-bottom: 1px solid #ccc;
+}
+
+.vider-btn {
+  background-color: #ff69b4;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 5px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+/* PRODUIT QUI VOLE */
+.fly-product {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+  pointer-events: none;
+  z-index: 300;
+}
+
+
